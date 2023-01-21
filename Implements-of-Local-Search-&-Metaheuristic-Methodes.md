@@ -4,6 +4,12 @@ Optimization is the process of finding the best solution among a set of possibil
 In this study, we will look at different ways to find the best solution by adjusting the
 settings of the problem. The methods that used in this study will be implemented using Python Programmation language. These are: #descent, **simulated annealing**, **guided local search**, **Tabu search**, and **genetic algorithms**. In addition, we will show a comparison of those methods in terms of the differences, pros, and cons of each method.
 ***
+### in this repository, you will find a Report containing:
+* Implementation of each algorithm.
+* Application of the algorithms in some problems.
+* Schema describes the algorithm.
+* charts of each algo...
+
 ![image](https://user-images.githubusercontent.com/67378945/213889755-a1c9ce17-eaf9-42e5-80ef-46eb79a5d4b7.png)
 ***
-### in this repository, you will find also the description and application of each algorithm in the report.
+
